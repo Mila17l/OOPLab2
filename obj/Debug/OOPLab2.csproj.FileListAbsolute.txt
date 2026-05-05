@@ -1,0 +1,212 @@
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.AssemblyReference.cache
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.DeviceTypeDialog.resources
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.MainForm.resources
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.FormActuators.resources
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.SensorForm.resources
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.Properties.Resources.resources
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.GenerateResource.cache
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.CoreCompileInputs.cache
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe.config
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.pdb
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.pdb
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe.config
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe.config
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\OOPLab2.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.AssemblyReference.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.DeviceTypeDialog.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.MainForm.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.FormActuators.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.SensorForm.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.Properties.Resources.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.GenerateResource.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.CoreCompileInputs.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Buffers.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Memory.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Buffers.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Memory.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.Up2Date
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.SuggestedBindingRedirects.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe.config
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe.config
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\OOPLab2.pdb
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\EntityFramework.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Npgsql.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Buffers.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Memory.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.dll
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\EntityFramework.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Npgsql.pdb
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\Npgsql.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Buffers.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Memory.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.xml
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.AssemblyReference.cache
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.SuggestedBindingRedirects.cache
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe.config
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.DeviceTypeDialog.resources
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.MainForm.resources
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.FormActuators.resources
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.SensorForm.resources
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.Properties.Resources.resources
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.GenerateResource.cache
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.CoreCompileInputs.cache
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.Up2Date
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe
+C:\VS (не Code)\OOPLab2\OOPLab2\obj\Debug\OOPLab2.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe.config
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\OOPLab2.exe
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\OOPLab2.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\EntityFramework.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Npgsql.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Buffers.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Memory.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.dll
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\EntityFramework.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Npgsql.pdb
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\Npgsql.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Buffers.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Memory.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.xml
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.AssemblyReference.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.SuggestedBindingRedirects.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe.config
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.DeviceTypeDialog.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.MainForm.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.FormActuators.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.SensorForm.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.Properties.Resources.resources
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.GenerateResource.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.CoreCompileInputs.cache
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.Up2Date
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.exe
+E:\Visual\progi\Uear2\OOP\OOPLab2\OOPLab2\obj\Debug\OOPLab2.pdb
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Buffers.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Memory.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.dll
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\EntityFramework.SqlServer.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.pdb
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\Npgsql.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Buffers.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Collections.Immutable.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Memory.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Numerics.Vectors.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Encodings.Web.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Text.Json.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Channels.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\bin\Debug\System.ValueTuple.xml
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.SuggestedBindingRedirects.cache
+C:\progi\Uear2\OOP\Lab2\OOPLab2\OOPLab2\obj\Debug\OOPLab2.csproj.Up2Date
